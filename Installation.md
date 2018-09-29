@@ -12,11 +12,45 @@ custom_updater:
 ```
 
 # Optional config options
+This is all the optional configuration options for this component.  
 
-| key | default | type | description
-| --- | --- | --- | ---
-| **track** | components| list | A list of what you want this component to track, possible values are `cards`/`components`/`python_scripts`.
-| **hide_sensor** | False | boolean | Option to set the sensors to be `hidden`, possible values are `True` / `False`.
-| **show_installable** | False | boolean | Option show installable components/cards, possible values are `True` / `False`.
-| **card_urls** | Empty | list | A list of additional urls to json with card info.
-| **component_urls** | Empty | list | A list of additional urls to json with component info.
+## Configuration option: `track`
+**default value:** `components`  
+**type:** List  
+**description:**  
+A list of what you want this component to track, possible values are:
+
+- `cards`
+- `components`
+- `python_scripts`
+
+## Configuration option: `hide_sensor`
+**default value:** `False`  
+**type:** boolean  
+**description:**  
+Option to set the sensors to be `hidden`, possible values are `True` / `False`.
+
+
+## Configuration option: `show_installable`
+**default value:** `False`  
+**type:** boolean  
+**description:**  
+Option show installable components/cards, possible values are `True` / `False`.
+
+## Configuration option: `card_urls`
+**default value:** ``  
+**type:** list  
+**description:**  
+A list of additional urls to json with card info.
+
+## Configuration option: `component_urls`
+**default value:** ``  
+**type:** list  
+**description:**  
+A list of additional urls to json with card info.
+
+## Configuration option: `python_script_urls`
+**default value:** ``  
+**type:** list  
+**description:**  
+A list of additional urls to json with python_script info.
