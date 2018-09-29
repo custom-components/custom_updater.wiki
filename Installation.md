@@ -20,5 +20,3 @@ custom_updater:
 | **show_installable** | False | boolean | Option show installable components/cards, possible values are `True` / `False`.
 | **card_urls** | Empty | list | A list of additional urls to json with card info.
 | **component_urls** | Empty | list | A list of additional urls to json with component info.
-
-***
