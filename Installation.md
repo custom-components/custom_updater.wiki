@@ -38,19 +38,37 @@ Option to set the sensors to be `hidden`, possible values are `True` / `False`.
 Option show installable components/cards, possible values are `True` / `False`.
 
 ## Configuration option: `card_urls`
-**default value:** ``  
+**default value:** None  
 **type:** list  
 **description:**  
 A list of additional urls to json with card info.
 
 ## Configuration option: `component_urls`
-**default value:** ``  
+**default value:** None  
 **type:** list  
 **description:**  
 A list of additional urls to json with card info.
 
 ## Configuration option: `python_script_urls`
-**default value:** ``  
+**default value:** None  
 **type:** list  
 **description:**  
 A list of additional urls to json with python_script info.
+
+# Full configuration example:
+
+```yaml
+custom_updater:
+  show_installable: True
+  hide_sensor: true
+  track:
+    - components
+    - cards
+    - python_scripts
+  card_urls:
+    - https://raw.githubusercontent.com/awesome-developer/my-awesome-repo/master/custom_cards.json
+  component_urls:
+    - https://raw.githubusercontent.com/awesome-developer/my-awesome-repo/master/custom_components.json
+  python_script_urls:
+    - https://raw.githubusercontent.com/awesome-developer/my-awesome-repo/master/python_scripts.json
+```
