@@ -1,6 +1,6 @@
-### Format of card_urls json
+This component can also be used to track your cards, for this to be possible you need to host a json file in your repo that your users can add to this component.
 
-The json can have multiple cards
+**Format example:**
 
 ```json
 {
@@ -19,4 +19,17 @@ The json can have multiple cards
       "changelog": "https://github.com/my-awesome-repo/awesome-card2/releases/latest"
     }
 }
+```
+**NB!: All the keys in this example must be present in the file!**
+
+***
+
+The user needs to add the raw file to the component under the optional option `card_urls`
+configuration example:
+```yaml
+custom_updater:
+  track:
+    - cards
+  card_urls:
+    - https://raw.githubusercontent.com/awesome-developer/my-awesome-repo/master/custom_cards.json
 ```
