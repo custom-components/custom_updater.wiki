@@ -1,1 +1,2 @@
-Welcome to the custom_updater wiki!
+- [Installation](https://github.com/custom-components/custom_updater/wiki/Installation)
+- [Notes for developers](https://github.com/custom-components/custom_updater/wiki/Notes-for-developers)
