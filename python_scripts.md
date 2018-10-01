@@ -6,14 +6,14 @@ This component can also be used to track your python_scripts, for this to be pos
 {
     "light_control": {
       "version": "0.0.7",
-      "local_location": "/python_scripts/light_control.py",
+      "local_location": "python_scripts/light_control.py",
       "remote_location": "https://raw.githubusercontent.com/awesome-developer/my-awesome-repo/master/python_scripts/light_control.py",
       "visit_repo": "https://github.com/awesome-developer/my-awesome-repo",
       "changelog": "https://github.com/awesome-developer/my-awesome-repo/releases/latest"
     },
     "notifier": {
       "version": "1.2.7",
-      "local_location": "/python_scripts/notifier.py",
+      "local_location": "python_scripts/notifier.py",
       "remote_location": "https://raw.githubusercontent.com/awesome-developer/my-awesome-repo/master/custom_components/notifier.py",
       "visit_repo": "https://github.com/awesome-developer/my-awesome-repo",
       "changelog": "https://github.com/awesome-developer/my-awesome-repo/releases/latest"
