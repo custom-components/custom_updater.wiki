@@ -1,6 +1,14 @@
 This component can also be used to track your cards, for this to be possible you need to host a json file in your repo that your users can add to this component.
 
-**Format example:**
+For cards that the user already have installed, it checks the `ui-lovelace.yaml` file, example for `awesome-card1.js`:
+```yaml
+resources:
+  - url: /local/tracker-card.js?v=0
+    type: js
+```
+The user needs to add `?v=0` after the card the first time.
+
+**Format example for json file:**
 
 ```json
 {
