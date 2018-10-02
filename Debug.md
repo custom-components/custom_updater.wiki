@@ -3,8 +3,9 @@
 Put this in your `configuration.yaml`
 
 ```yaml
-logger:
-  default: warn
+logger: # https://www.home-assistant.io/components/logger/
+  default: critical
   logs:
-    custom_components.custom_updater: debug
+    custom_components: debug
+    pyupdate: debug
 ```
