@@ -1,6 +1,4 @@
-This component can also be used to track your python_scripts, for this to be possible you need to host a json file in your repo that your users can add to this component, you also need to add a local version tag inside the `.py` file, supported formats for this are:
-- `VERSION = 'x.y.z'`
-- `__version__ = 'x.y.z'`
+This component can also be used to track your python_scripts, for this to be possible you need to host a json file in your repo that your users can add to this component, you also need to add a local version tag inside the `.py` file, the supported format for this are `VERSION = 'x.y.z'`.
 
 **Format example:**
 
