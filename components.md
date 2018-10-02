@@ -2,7 +2,7 @@ This component can also be used to track your components/platforms, for this to 
 - `VERSION = 'x.y.z'`
 - `__version__ = 'x.y.z'`
 
-**Format example:**
+**Format example for json file:**
 
 ```json
 {
