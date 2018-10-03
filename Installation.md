@@ -41,19 +41,25 @@ Option show installable components/cards, possible values are `True` / `False`.
 **default value:** None  
 **type:** list  
 **description:**  
-A list of additional urls to json with card info.
+A list of additional URLs to json with card info.  
+
+_This part are considered advanced configuration, this option is here to provide support for third-party cards, **do not** add anything here unless a card dev has made a special json file for this you can point to, putting in a URL directly to a card here will **not** work, and can potentially cause the component to fail._
 
 ## Configuration option: `component_urls`
 **default value:** None  
 **type:** list  
 **description:**  
-A list of additional urls to json with card info.
+A list of additional urls to json with card info.  
+
+_This part are considered advanced configuration, this option is here to provide support for third-party components, **do not** add anything here unless a component dev has made a special json file for this you can point to, putting in a URL directly to a card here will **not** work, and can potentially cause the component to fail._
 
 ## Configuration option: `python_script_urls`
 **default value:** None  
 **type:** list  
 **description:**  
-A list of additional urls to json with python_script info.
+A list of additional urls to json with python_script info.  
+
+_This part are considered advanced configuration, this option is here to provide support for third-party python_script, **do not** add anything here unless a python_script dev has made a special json file for this you can point to, putting in a URL directly to a card here will **not** work, and can potentially cause the component to fail._
 
 # Full configuration example:
 
