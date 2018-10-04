@@ -24,7 +24,7 @@ A list of what you want this component to track, possible values are:
 - `components`
 - `python_scripts`
 
-## Configuration option: `hidden`
+## Configuration option: `hide_sensor`
 **default value:** `False`  
 **type:** boolean  
 **description:**  
