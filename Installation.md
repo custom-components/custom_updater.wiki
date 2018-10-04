@@ -35,7 +35,8 @@ Option to set the sensors to be `hidden`, possible values are `True` / `False`.
 **default value:** `False`  
 **type:** boolean  
 **description:**  
-Option show installable components/cards, possible values are `True` / `False`.
+Option show installable components/cards, possible values are `True` / `False`.  
+This will show **all** elements from every source you are tracking.
 
 ## Configuration option: `card_urls`
 **default value:** None  
