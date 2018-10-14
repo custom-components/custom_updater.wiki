@@ -67,7 +67,7 @@ _This part are considered advanced configuration, this option is here to provide
 ```yaml
 custom_updater:
   show_installable: true
-  hidden: true
+  hide_sensor: true
   track:
     - components
     - cards
