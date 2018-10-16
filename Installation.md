@@ -61,21 +61,3 @@ _This part are considered advanced configuration, this option is here to provide
 A list of additional urls to json with python_script info.  
 
 _This part are considered advanced configuration, this option is here to provide support for third-party python_script, **do not** add anything here unless a python_script dev has made a special json file for this you can point to, putting in a URL directly to a card here will **not** work, and can potentially cause the component to fail._
-
-# Full configuration example:
-
-```yaml
-custom_updater:
-  show_installable: true
-  hide_sensor: true
-  track:
-    - components
-    - cards
-    - python_scripts
-  card_urls:
-    - https://raw.githubusercontent.com/awesome-developer/my-awesome-repo/master/custom_cards.json
-  component_urls:
-    - https://raw.githubusercontent.com/awesome-developer/my-awesome-repo/master/custom_components.json
-  python_script_urls:
-    - https://raw.githubusercontent.com/awesome-developer/my-awesome-repo/master/python_scripts.json
-```
