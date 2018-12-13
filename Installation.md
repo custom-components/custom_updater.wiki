@@ -24,6 +24,17 @@ A list of what you want this component to track, possible values are:
 - `components`
 - `python_scripts`
 
+### Note about tracking cards on HA version > 0.84.0
+
+_This will only work if you use yaml mode._
+
+```yaml
+lovelace:
+  mode: yaml
+```
+
+_No I will not add the possibility to use storrage to this component._
+
 ## Configuration option: `hide_sensor`
 **default value:** `False`  
 **type:** boolean  
