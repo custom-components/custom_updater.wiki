@@ -68,3 +68,9 @@ _This part are considered advanced configuration, this option is here to provide
 A list of additional urls to json with python_script info.  
 
 _This part are considered advanced configuration, this option is here to provide support for third-party python_script, **do not** add anything here unless a python_script dev has made a special json file for this you can point to, putting in a URL directly to a card here will **not** work, and can potentially cause the component to fail._
+
+
+
+### Config validation
+
+Home Assistant will fail configuration validation the first time after you add this, this is because it does not know of it and it's capabilities (config options)
