@@ -1,4 +1,5 @@
 * [Installation](https://github.com/custom-components/custom_updater/wiki/Installation)
+* [ISSUES?](https://github.com/custom-components/custom_updater/wiki/ISSUES%3F)
 * [Debug](https://github.com/custom-components/custom_updater/wiki/Debug)
 * [Services](https://github.com/custom-components/custom_updater/wiki/Services)
 * [Notes for developers](https://github.com/custom-components/custom_updater/wiki/Notes-for-developers)
