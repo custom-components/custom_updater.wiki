@@ -62,6 +62,8 @@ To make it register the version, run the service `custom_updater.update_all` or 
 
 ## Upgrading from pre `4.0.0` and custom_cards.
 
+First of all you shoudld read this https://github.com/custom-components/custom_updater/releases/tag/4.0.0
+
 The first time you start up it will not know the local version of your cards, to solve this run the service `custom_updater.update_all` or click the "UPDATE ALL"button if you are using the [`tracker-card`](https://github.com/custom-cards/tracker-card).
 
 ## The `/customcards` endpoint
