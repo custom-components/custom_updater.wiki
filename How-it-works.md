@@ -22,3 +22,39 @@ _[For this to work the developer has to make a json file you can add the url to.
 
 
 # Special notes for custom_cards
+
+In the "early days" of this component (before `4.0.0`) it used a `?v=xxx` tag at the end of the resources you had in your `ui-lovelace.yaml` file, this was done to have some sort of "control" of the file version, and it also served as a cache buster when your elements got upgraded.
+
+From version `4.0.0` it now comes with a new endpoint `/customcards` that are similar to `/local` but without caching, local version control is also moved to `.storage/custom_updater.cards`.
+
+To take advantage of this new "cacheless" endpoint you need to use that in the resource section of your lovelace configuration.
+
+## resource examples:
+
+### Old (pre `4.0.0`) style:
+
+```
+resources:
+  - url: /local/my-custom-card.js?v=0.0.3
+    type: js
+  - url: /local/custom-lovelace/my-custom-card.js?v=0.0.3
+    type: js
+  - url: /local/custom-lovelace/my-custom-card/my-custom-card.js?v=0.0.3
+    type: module
+```
+
+### New (post`4.0.0`) style:
+
+```
+resources:
+  - url: /customcards/my-custom-card.js
+    type: js
+  - url: /customcards/custom-lovelace/my-custom-card.js
+    type: js
+  - url: /customcards/custom-lovelace/my-custom-card/my-custom-card.js
+    type: module
+```
+
+So this means when you add a card to be tracked after version `4.0.0` you folow the instructions from the developer of that card, but when you get to the part where you add it to the resources you replace `/local/` with `/customcards/`.
+
+**Note: The card should still be under `www/`, `/customcards/` also uses this directory to serve the files.**
