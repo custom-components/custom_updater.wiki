@@ -68,4 +68,6 @@ The first time you start up it will not know the local version of your cards, to
 
 ## The `/customcards` endpoint
 
-This enpoint are designed to work with custom cards that this component track and update, but you can also use it for other things you don't want to be cached like cards in development, images and other dynamic/semi-dynamic files.
+This endpoint are designed to work with custom cards that this component track and update, but you can also use it for other things you don't want to be cached like cards in development, images, and other dynamic/semi-dynamic files.
+
+When using this component, every item you can reference with `http(s)://haurl/local/` can also be referenced as `http(s)://haurl/customcards/` to skip caching of that resource.
