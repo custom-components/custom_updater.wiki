@@ -14,9 +14,9 @@ custom_updater:
 # Optional config options
 This is all the optional configuration options for this component.  
 
-## Configuration option: `mode`
+## Configuration option: `mode`  
 **default value:** `yaml`  
-**type:** string
+**type:** string  
 **description:**  
 Which mode you use for your lovelace config, the default for Home Assistant is `storage`, but here it's `yaml`.  
 Possible values are `yaml`(default)/`storage`
