@@ -1,5 +1,5 @@
 * [Installation](https://github.com/custom-components/custom_updater/wiki/Installation)
-* [custom_cards (usage)](https://github.com/custom-components/custom_updater/wiki/Custom-Cards)
+* [How it works](https://github.com/custom-components/custom_updater/wiki/How-it-works)
 * [ISSUES?](https://github.com/custom-components/custom_updater/wiki/ISSUES%3F)
 * [Debug](https://github.com/custom-components/custom_updater/wiki/Debug)
 * [Services](https://github.com/custom-components/custom_updater/wiki/Services)
