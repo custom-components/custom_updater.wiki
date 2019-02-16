@@ -1,1 +1,11 @@
+* [Installation](https://github.com/custom-components/custom_updater/wiki/Installation)
+* [How it works](https://github.com/custom-components/custom_updater/wiki/How-it-works)
+* [ISSUES?](https://github.com/custom-components/custom_updater/wiki/ISSUES%3F)
+* [Debug](https://github.com/custom-components/custom_updater/wiki/Debug)
+* [Services](https://github.com/custom-components/custom_updater/wiki/Services)
+* [Notes for developers](https://github.com/custom-components/custom_updater/wiki/Notes-for-developers)
+  * [cards](https://github.com/custom-components/custom_updater/wiki/cards)
+  * [components](https://github.com/custom-components/custom_updater/wiki/components)
+  * [python_scripts](https://github.com/custom-components/custom_updater/wiki/python_scripts)
+
 ***
