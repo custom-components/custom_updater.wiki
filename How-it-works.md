@@ -58,3 +58,10 @@ resources:
 So this means when you add a card to be tracked after version `4.0.0` you folow the instructions from the developer of that card, but when you get to the part where you add it to the resources you replace `/local/` with `/customcards/`.
 
 **Note: The card should still be under `www/`, `/customcards/` also uses this directory to serve the files.**
+
+When you add a new card, this component will not know the version it has, but we can assume that you downloaded the latest version.
+To make it register the version, run the service `custom_updater.update_all` or click the "UPDATE ALL" button  if you are using the [`tracker-card`](https://github.com/custom-cards/tracker-card).
+
+## Upgrading from pre `4.0.0` and custom_cards.
+
+The first time you start up it will not know the local version of your cards, to solve this run the service `custom_updater.update_all` or click the "UPDATE ALL" button  if you are using the [`tracker-card`](https://github.com/custom-cards/tracker-card).
