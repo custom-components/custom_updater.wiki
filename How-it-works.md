@@ -1,5 +1,3 @@
-**NB!: This is not yet complete.**
-
 # General
 
 _Since I'm lazy I will reference [cards, components, python_scripts] as element/elements here._
