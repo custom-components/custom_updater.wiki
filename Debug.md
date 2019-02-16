@@ -6,6 +6,6 @@ Put this in your `configuration.yaml`
 logger: # https://www.home-assistant.io/components/logger/
   default: error
   logs:
-    custom_components: debug
+    custom_components.custom_updater: debug
     pyupdate: debug
 ```
