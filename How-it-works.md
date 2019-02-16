@@ -65,3 +65,7 @@ To make it register the version, run the service `custom_updater.update_all` or 
 ## Upgrading from pre `4.0.0` and custom_cards.
 
 The first time you start up it will not know the local version of your cards, to solve this run the service `custom_updater.update_all` or click the "UPDATE ALL"button if you are using the [`tracker-card`](https://github.com/custom-cards/tracker-card).
+
+## The `/customcards` endpoint
+
+This enpoint are designed to work with custom cards that this component track and update, but you can also use it for other things you don't want to be cached like cards in development, images and other dynamic/semi-dynamic files.
