@@ -22,7 +22,7 @@ Which mode you use for your lovelace config, the default for Home Assistant is `
 Possible values are `yaml`(default)/`storage`
 
 ## Configuration option: `track`
-**default value:** `components`  
+**default value:** `components`, `cards`  
 **type:** List  
 **description:**  
 A list of what you want this component to track, possible values are:
