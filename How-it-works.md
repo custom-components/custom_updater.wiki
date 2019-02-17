@@ -2,6 +2,8 @@
 
 _Since I'm lazy I will reference [cards, components, python_scripts] as element/elements here._
 
+This uses [pyupdate](https://github.com/ludeeus/pyupdate) to handle most of its functions.
+
 By default this component checks for updates for your elements against two files hosted on GitHub.
 
 - https://raw.githubusercontent.com/custom-cards/information/master/repos.json
