@@ -65,7 +65,7 @@ To make it register the version, run the service `custom_updater.update_all` or 
 
 ## Upgrading from pre `4.0.0` and custom_cards.
 
-First of all you shoudld read this https://github.com/custom-components/custom_updater/releases/tag/4.0.0
+First of all you should read this https://github.com/custom-components/custom_updater/releases/tag/4.0.0
 
 The first time you start up it will not know the local version of your cards, to solve this run the service `custom_updater.update_all` or click the "UPDATE ALL"button if you are using the [`tracker-card`](https://github.com/custom-cards/tracker-card).
 
@@ -74,3 +74,5 @@ The first time you start up it will not know the local version of your cards, to
 This endpoint are designed to work with custom cards that this component track and update, but you can also use it for other things you don't want to be cached like cards in development, images, and other dynamic/semi-dynamic files.
 
 When using this component, every item you can reference with `http(s)://haurl/local/` can also be referenced as `http(s)://haurl/customcards/` to skip caching of that resource.
+
+Like with the `/local` endpoint the resources still need to be in the `www` directory (folder).
