@@ -60,8 +60,7 @@ So this means when you add a card to be tracked after version `4.0.0` you follow
 **Note: The card should still be under `www/`,  
 `/customcards/` also uses this directory to serve the files.**
 
-When you add a new card, this component will not know the version it has, but we can assume that you downloaded the latest version.
-To make it register the version, run the service `custom_updater.update_all` or click the "UPDATE ALL"button if you are using the [`tracker-card`](https://github.com/custom-cards/tracker-card).
+When you add a new card, this component will not know the version it has, but it assumes that you downloaded the latest version.
 
 ## Upgrading from pre `4.0.0` and custom_cards.
 
