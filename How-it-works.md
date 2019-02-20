@@ -75,3 +75,15 @@ This endpoint are designed to work with custom cards that this component track a
 When using this component, every item you can reference with `http(s)://haurl/local/` can also be referenced as `http(s)://haurl/customcards/` to skip caching of that resource.
 
 Like with the `/local` endpoint the resources still need to be in the `www` directory (folder).
+
+## Updating
+
+When you use this to update your elements with the service `custom_udater.update_all` or the "UPDATE ALL" button in the tracker-card, you need to take an extra manual step for it to take effect.
+
+### Components
+
+If you update a component you need to restart Home Assistant.
+
+### Cards
+
+If you update cards you need to reload the fronent (F5).
