@@ -40,7 +40,6 @@ _The json file can **only** contain data about one card._
 ```json
 {
     "awesome-card": {
-      "updated_at": "1970-01-01",
       "version": "0.0.7",
       "remote_location": "https://raw.githubusercontent.com/my-awesome-repo/awesome-card/master/awesome-card.js",
       "visit_repo": "https://github.com/my-awesome-repo/awesome-card",
