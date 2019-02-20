@@ -1,5 +1,7 @@
 _`super_custom` cards is a new concept that was added in version 4.2.something._
 
+**Note: Not all custom cards are supported with this, it's up to the developer to add support for the card.**
+
 This new concept makes it really easy to install new custom_cards, and will also open up for even more card support.  
 As with everything else, there are some "rules" to make this work.
 
