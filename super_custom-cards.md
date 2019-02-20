@@ -59,7 +59,7 @@ resources:
   - url: /customcards/github/my-awesome-repo/awesome-card.js?track=true
     type: module
 
-3. Run the service `custom_updater.check_all` or click the "CHECK" button if you use the tracker-card.
+3. Run the service `custom_updater.check_all` or click the "CHECK" button if you use the [tracker-card](https://github.com/custom-cards/tracker-card).
 4. Refresh the website.
 ```
 
