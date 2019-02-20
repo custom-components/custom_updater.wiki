@@ -27,7 +27,7 @@ As a developer to take advantage of this:
 
 - Your card must be hosted on GitHub.
 - The card-name and repo-name must be identical.
-- In the root of the repo dere must be a .json (manifest) file with one of these names:
+- In the root of the repo there must be a .json (manifest) file with one of these names:
   - custom_card.json
   - tracker.json
   - updater.json
