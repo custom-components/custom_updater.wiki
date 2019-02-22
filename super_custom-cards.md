@@ -109,3 +109,4 @@ It will try to get these:
 
 - If you added a card with this method, and the `www` dir did not exist, it will create it, restart og Home Assistant is **not** needed.
 - This also works for all cards in  ["The master list on the GH org for custom_cards"](https://github.com/custom-cards/information/blob/master/repos.json) and those you have added with the `card_urls` option.
+- Adding `?track=true` at the end of a url that does not use this concept will not do anything.
