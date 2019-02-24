@@ -3,6 +3,7 @@
   * [super_custom cards](https://github.com/custom-components/custom_updater/wiki/super_custom-cards)
 * [Skip trcaking](https://github.com/custom-components/custom_updater/wiki/Skip-tracking)
 * [ISSUES?](https://github.com/custom-components/custom_updater/wiki/ISSUES%3F)
+  * [Known issues](https://github.com/custom-components/custom_updater/wiki/Known-issues)
 * [Debug](https://github.com/custom-components/custom_updater/wiki/Debug)
 * [Services](https://github.com/custom-components/custom_updater/wiki/Services)
 * [Notes for developers](https://github.com/custom-components/custom_updater/wiki/Notes-for-developers)
