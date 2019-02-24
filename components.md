@@ -2,14 +2,16 @@ This component can also be used to track your components/platforms, for this to 
 - `VERSION = 'x.y.z'`
 - `__version__ = 'x.y.z'`
 
+The "name" (main key) of the platform should be in the `domain.name` format, like `camera.combined` in the example below.
+
 **Format example for json file:**
 
 ```json
 {
     "camera.combined": {
         "version": "0.0.7",
-        "local_location": "custom_components/camera/combined.py",
-        "remote_location": "https://raw.githubusercontent.com/awesome-developer/my-awesome-repo/master/custom_components/camera/combined.py",
+        "local_location": "custom_components/combined/camera.py",
+        "remote_location": "https://raw.githubusercontent.com/awesome-developer/my-awesome-repo/master/custom_components/combined/camera.py",
         "visit_repo": "https://github.com/awesome-developer/my-awesome-repo",
         "changelog": "https://github.com/awesome-developer/my-awesome-repo/releases/latest"
     },
