@@ -1,6 +1,24 @@
-This component can also be used to track your components/platforms, for this to be possible you need to host a json file in your repo that your users can add to this component, you also need to add a local version tag inside the `.py` file, supported formats for this are:
-- `VERSION = 'x.y.z'`
-- `__version__ = 'x.y.z'`
+This component can also be used to track your components/platforms, for this to be possible you need to host a json file in your repo that your users can add to this component, you also need to add a local version tag inside the `.py` file
+
+## Version tags
+For platforms(single file), you need to put the tag inside the .py file.
+For component (from version `4.2.12`) you can import it from another file ex. `const.py`, if you do you need to use full path for the import, example:
+
+```python
+from custom_components.mail_daemon.const import VERSION
+```
+
+### Supported tag formats
+
+```python
+VERSION = 'x.y.z'
+```
+
+```python
+__version__ = 'x.y.z'
+```
+
+## JSON file examples
 
 The "name" (main key) of the platform should be in the `domain.name` format, like `camera.combined` in the example below.
 
