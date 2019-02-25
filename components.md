@@ -41,3 +41,24 @@ custom_updater:
   component_urls:
     - https://raw.githubusercontent.com/awesome-developer/my-awesome-repo/master/custom_components.json
 ```
+
+## Extra resources
+
+The components of today are no longer just a single file, from version `4.2.11` additional resources can be downloaded (if defined in the json file).
+
+_See the `mail_daemon` example above on how to include the `resources` key_
+
+For this to work the component need to be in it's own directory and be named `__init__.py` on the `local_location` key, example:
+
+```text
+"local_location": "/custom_components/mail_daemon/__init__.py",
+```
+
+Additional resources from the `resources` key will be downloaded to the same dir as this component.
+The result of the example for `mail_daemon` will be:
+
+```text
+custom_components/mail_daemon/__init__.py
+custom_components/mail_daemon/const.py
+custom_components/mail_daemon/services.yaml
+```
