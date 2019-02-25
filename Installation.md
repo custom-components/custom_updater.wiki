@@ -14,13 +14,6 @@ custom_updater:
 # Optional config options
 This is all the optional configuration options for this component.  
 
-## Configuration option: `mode`  
-**default value:** `yaml`  
-**type:** string  
-**description:**  
-Which mode you use for your lovelace config, the default for Home Assistant is `storage`, but here it's `yaml`.  
-Possible values are `yaml`(default)/`storage`
-
 ## Configuration option: `track`
 **default value:** `components`, `cards`  
 **type:** List  
@@ -44,6 +37,8 @@ Option to set the sensors to be `hidden`, possible values are `True` / `False`.
 **description:**  
 Option show installable components/cards, possible values are `True` / `False`.  
 This will show **all** elements from every source you are tracking.
+
+__Not in use__
 
 ## Configuration option: `card_urls`
 **default value:** None  
