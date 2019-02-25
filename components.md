@@ -10,14 +10,14 @@ The "name" (main key) of the platform should be in the `domain.name` format, lik
 {
     "camera.combined": {
         "version": "0.0.7",
-        "local_location": "custom_components/combined/camera.py",
+        "local_location": "/custom_components/combined/camera.py",
         "remote_location": "https://raw.githubusercontent.com/awesome-developer/my-awesome-repo/master/custom_components/combined/camera.py",
         "visit_repo": "https://github.com/awesome-developer/my-awesome-repo",
         "changelog": "https://github.com/awesome-developer/my-awesome-repo/releases/latest"
     },
     "mail_daemon": {
         "version": "0.0.7",
-        "local_location": "custom_components/mail_daemon/__init__.py",
+        "local_location": "/custom_components/mail_daemon/__init__.py",
         "remote_location": "https://raw.githubusercontent.com/awesome-developer/my-awesome-repo/master/custom_components/mail_daemon/__init__.py",
         "visit_repo": "https://github.com/awesome-developer/my-awesome-repo",
         "changelog": "https://github.com/awesome-developer/my-awesome-repo/releases/latest",
