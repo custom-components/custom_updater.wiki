@@ -2,10 +2,14 @@ This component can also be used to track your components/platforms, for this to 
 
 ## Version tags
 For platforms(single file), you need to put the tag inside the .py file.
-For component (from version `4.2.12`) you can import it from another file ex. `const.py`, if you do you need to use full path for the import, example:
+For component (from version `4.2.12`) you can import it from another file ex. `const.py`, example:
 
 ```python
 from custom_components.mail_daemon.const import VERSION
+```
+
+```python
+from .const import VERSION
 ```
 
 ### Supported tag formats
