@@ -86,4 +86,4 @@ If you update a component you need to restart Home Assistant.
 
 ### Cards
 
-If you update cards you need to reload the fronent (F5).
+If you update cards you need to reload the frontend (F5).
