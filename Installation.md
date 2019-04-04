@@ -1,6 +1,6 @@
 # Step 1
 
-Install this component by copying the file [`/custom_components/custom_updater.py`](https://github.com/custom-components/custom_updater/blob/master/custom_components/custom_updater.py) from this repo.  
+Install this component by copying the file [`/custom_components/custom_updater.py`](https://raw.githubusercontent.com/custom-components/custom_updater/master/custom_components/custom_updater.py) from this repo.  
 Place it here `<config directory>/custom_components/custom_updater.py` on your Home Assistant instance.
 
 # Step 2
